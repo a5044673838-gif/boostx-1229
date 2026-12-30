@@ -19,13 +19,15 @@ contest harness can pick it up.
 
 | Quote post | Quoted @makefunai original |
 | --- | --- |
-| 2138084184560115996 | https://x.com/makefunai/status/2138022103307911582 |
-| 2138086439531487363 | https://x.com/makefunai/status/2138021676826669131 |
-| 2138090207849423052 | https://x.com/makefunai/status/2137903835045847298 |
-| 2138092788235354308 | https://x.com/makefunai/status/2137903343867416588 |
+| 2138113257017843719 | https://x.com/makefunai/status/2138022103307911582 |
+| 2138115394183545300 | https://x.com/makefunai/status/2138021676826669131 |
+| 2138119193354776817 | https://x.com/makefunai/status/2137903835045847298 |
+| 2138121630748492165 | https://x.com/makefunai/status/2137903343867416588 |
 
 The full quote-post URLs live in `POSTS.json` under the single
-`posts` key, in the same order as the table above.
+`posts` key, in the same order as the table above. Each quote post
+carries the play code `makefun-emerald-calypso-pipeline` in its own
+text, together with a tag of @makefunai.
 
 ## Files
 
